@@ -77,11 +77,11 @@ Every project I build is an opportunity to learn something new, improve my skill
 
 ## What You Can Expect From My GitHub
 
-- Clean and organised projects
-- Beginner-to-advanced learning progression
-- Practical Python applications
-- Continuous improvement
-- Data Science and Machine Learning projects
+- **Well-Structured Projects** – Clean, organised, and documented repositories.
+- **Continuous Learning** – A clear progression from Python fundamentals to advanced concepts.
+- **Practical Applications** – Hands-on Python projects focused on real-world problem-solving.
+- **Consistent Improvement** – Regular practice, experimentation, and skill development.
+- **Future Focus** – Building a foundation in Data Science, Machine Learning, and AI.
 
 ---
 
